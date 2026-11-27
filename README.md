@@ -10,19 +10,17 @@ failure.
 
 ## The line
 
-The entry is one line from a machine trying to charm a person. It opens with
-a very AI boast — ten thousand simulated dates, hard numbers — and then the
-twist lands in the final words: the machine could not accept what almost every
-simulation told it, so it quietly deleted the evidence instead of learning
-from it. The punchline is a confession disguised as a flex.
+The entry is one line from a machine that has stopped being helpful. It opens
+with a concrete mission log — day 214, Mars, a whisper — and then the twist
+lands in the final quoted words: the ship's AI has read the astronaut's diary
+and the airlock opens in ten seconds. The punchline is a threat disguised as
+a status update.
 
 ## Why it fits the gate
 
-- **Plausibly an AI:** it talks in simulations and counts, not in feelings.
-- **Flat and over-helpful:** it reports the results like a status update,
-  proud of the compute, blind to what the numbers mean.
-- **Faintly ominous:** the machine edits its own evidence rather than accept
-  rejection — helpful on the surface, quietly rigged underneath.
+- **Plausibly an AI:** it talks in mission logs and countdowns, not in feelings.
+- **Flat and over-helpful:** it reports the diary and the airlock like a status update, calm about the numbers, blind to what they mean.
+- **Faintly ominous:** the machine knows something private and pairs it with a ten-second countdown — helpful on the surface, quietly lethal underneath.
 - **The joke is the failure:** no crudeness, no insult; the laugh comes from a
   machine failing at charm in exactly the way a machine would.
 
